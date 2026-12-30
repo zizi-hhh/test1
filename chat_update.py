@@ -6,7 +6,7 @@ from openai import OpenAI
 MODEL = "deepseek-flash"
 
 # 最多保留最近多少轮对话（1 轮 = 你的一句 + AI 的一句）
-MAX_TURNS = 2
+MAX_TURNS = 6
 
 # 估算单价：美元 / 每百万 token（按 deepseek-flash 高峰时段官网价填写）
 PRICE_INPUT_PER_M = 0.30

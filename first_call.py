@@ -15,6 +15,7 @@ client = OpenAI(
 # 发请求
 resp = client.chat.completions.create(
     model="deepseek-flash",
+    #发给模型的对话列表，就是上下文
     messages=[
         {"role": "system", "content": "你是一个耐心的老师"},
         {"role": "user", "content": "解释什么是 API"}
